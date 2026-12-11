@@ -1,29 +1,32 @@
-# Site Build Settings
+# Identidad y metadatos del sitio
+title: Blog de Alejo
+author: Alejo
+email: alejo@gmail.com
+description: >- 
+  Blog de Alejo de la actividad 2 apartado 1 A
+lang: es
+timezone: Europe/Madrid
 
-# Jekyll-paginate-v2 configuration
-#  pagination:
-#   enabled: true
-#   per_page: 5
-#   permalink: '/page/:num/'
-#   title: ':title - page :num of :max'
-#   limit: 0
-#   sort_field: 'date'
-#   sort_reverse: true
+# Rutas de GitHub Pages (ajustado a actividad21-2A)
+baseurl: "/actividad21-2A" 
+url: "https://Alejor07.github.io" 
 
-# jekyll-paginate configuration
-paginate:            5
+# Redes sociales
+twitter_username: Alejor07
+github_username:  Alejor07
 
-# Build settings
-markdown:            kramdown
-highlighter:         rouge
-permalink:           /:title
-plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
+# Configuración obligatoria para el tema Lagrange
+permalink: /:title
+paginate: 5
 
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
-description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+# Plugins necesarios (se elimina 'theme: minima' para usar los layouts de Lagrange)
+plugins:
+  - jekyll-feed
+  - jekyll-paginate
+  - jekyll-seo-tag
 
-# RSS 2.0 can be used instead of Atom by uncommenting following two lines
-#feed:
-#  path: rss-feed.xml
+# Archivos excluidos de la compilación
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
