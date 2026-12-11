@@ -1,10 +1,42 @@
 ---
-layout: home
+layout: default
 title: Blog de Alejo
 author: Alejo
 ---
-**Bienvenidos a mi blog de musica**
 
-*Aqui subire noticias relacionadas con temas musicales*
+<div class="welcome-section" style="margin-bottom: 2.5rem; border-bottom: 1px solid #eee; padding-bottom: 1.5rem;">
+  <p><strong>Bienvenidos a mi blog de musica</strong></p>
+  <p><em>Aqui subire noticias relacionadas con temas musicales</em></p>
+  <img src="https://th.bing.com/th/id/R.2e7e4ad4f8514dcb2219d4f3479a4ea4?rik=Z5SjRPUCYxkdvg&pid=ImgRaw&r=0" alt="Nota musica" width="150">
+</div>
 
-<img src="https://th.bing.com/th/id/R.2e7e4ad4f8514dcb2219d4f3479a4ea4?rik=Z5SjRPUCYxkdvg&pid=ImgRaw&r=0" alt="Nota musica" width="150">
+{% for post in paginator.posts %}
+  <div class="posts-container">
+    <h1>
+      <a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a>
+    </h1>
+    {% if post.image %}
+      <div class="thumbnail-container">
+        <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.image }}"></a>
+      </div>
+    {% endif %}
+    <p>
+      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.github.url }}{{ post.url }}">Leer más</a>
+      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
+    </p>
+  </div>
+{% endfor %}
+
+<!-- Paginación -->
+<div class="pagination">
+  {% if paginator.next_page %}
+    <a class="pagination-button pagination-active next" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
+  {% else %}
+    <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
+  {% endif %}
+  {% if paginator.previous_page %}
+    <a class="pagination-button pagination-active" href="{{ site.baseurl }}{{ paginator.previous_page_path }}">{{ site.data.settings.pagination.previous_page }}</a>
+  {% else %}
+    <span class="pagination-button">{{ site.data.settings.pagination.previous_page }}</span>
+  {% endif %}
+</div>
