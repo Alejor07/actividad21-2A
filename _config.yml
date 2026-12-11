@@ -1,32 +1,9 @@
-# Identidad y metadatos del sitio
-title: Blog de Alejo
-author: Alejo
-email: alejo@gmail.com
-description: >- 
-  Blog de Alejo de la actividad 2 apartado 1 A
-lang: es
-timezone: Europe/Madrid
+---
+layout: page
+title: Contacto
+permelink: /contacto/
+---
 
-# Rutas de GitHub Pages (ajustado a actividad21-2A)
-baseurl: "/actividad21-2A" 
-url: "https://Alejor07.github.io" 
-
-# Redes sociales
-twitter_username: Alejor07
-github_username:  Alejor07
-
-# Configuración obligatoria para el tema Lagrange
-permalink: /:title
-paginate: 5
-
-# Plugins necesarios (se elimina 'theme: minima' para usar los layouts de Lagrange)
-plugins:
-  - jekyll-feed
-  - jekyll-paginate
-  - jekyll-seo-tag
-
-# Archivos excluidos de la compilación
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
+Puedes escribirme a [{{ site.mail }}](mailto:{{ site.email }})
+O ver mis repositorios en
+[GitHub](https://github.com/{{ site.github_username }})
