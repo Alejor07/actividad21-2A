@@ -2,29 +2,25 @@ title: Blog de Alejo
 author: Alejo
 email: alejo@gmail.com
 description: >- 
-  Blog de Alejo de la actividad 2 apartado 1 A
+  Blog de Alejo de la actividad 2 apartado 2 A
 lang: es
 timezone: Europe/Madrid
 
-# Rutas de GitHub Pages (ajustado a actividad21-2A)
+
 baseurl: "/actividad21-2A" 
 url: "https://Alejor07.github.io" 
 
-# Redes sociales
 twitter_username: Alejor07
 github_username:  Alejor07
 
-# Configuración obligatoria para el tema Lagrange
 permalink: /:title
 paginate: 5
 
-# Plugins necesarios (se elimina 'theme: minima' para usar los layouts de Lagrange)
 plugins:
   - jekyll-feed
   - jekyll-paginate
   - jekyll-seo-tag
 
-# Archivos excluidos de la compilación
 exclude:
   - README.md
   - Gemfile
