@@ -4,6 +4,7 @@ frontend:
     preBuild:
       commands:
         - bundle config set --local path vendor/bundle
+        - rm -f Gemfile.lock
         - bundle install
     build:
       commands:
