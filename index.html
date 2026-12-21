@@ -5,9 +5,9 @@ author: Alejo
 ---
 
 <div class="welcome-section" style="margin-bottom: 2.5rem; border-bottom: 1px solid #eee; padding-bottom: 1.5rem;">
-  <p><strong>Bienvenidos a mi blog de musica</strong></p>
-  <p><em>Aqui subire noticias relacionadas con temas musicales</em></p>
-  <img src="https://th.bing.com/th/id/R.2e7e4ad4f8514dcb2219d4f3479a4ea4?rik=Z5SjRPUCYxkdvg&pid=ImgRaw&r=0" alt="Nota musica" width="150">
+  <p><strong>Bienvenidos a mi blog de música</strong></p>
+  <p><em>Aquí subo noticias relacionadas con temas musicales, ahora con el tema Lagrange</em></p>
+  <img src="{{ site.baseurl }}/assets/img/nota-musical.svg" alt="Nota musical" width="420">
 </div>
 
 {% for post in paginator.posts %}
@@ -17,11 +17,11 @@ author: Alejo
     </h1>
     {% if post.image %}
       <div class="thumbnail-container">
-        <a href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.image }}"></a>
+        <a href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}/assets/img/{{ post.image }}"></a>
       </div>
     {% endif %}
     <p>
-      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.github.url }}{{ post.url }}">Leer más</a>
+      {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.baseurl }}{{ post.url }}">Leer más</a>
       <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
     </p>
   </div>
@@ -30,7 +30,7 @@ author: Alejo
 <!-- Paginación -->
 <div class="pagination">
   {% if paginator.next_page %}
-    <a class="pagination-button pagination-active next" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
+    <a class="pagination-button pagination-active next" href="{{ site.baseurl }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
   {% else %}
     <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
   {% endif %}

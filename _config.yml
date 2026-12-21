@@ -2,7 +2,7 @@ title: Blog de Alejo
 author: Alejo
 email: alejo@gmail.com
 description: >- 
-  Blog de Alejo de la actividad 2 apartado 2 A
+  Blog personal de Alejo sobre música actual, con el tema Lagrange de Jekyll para la Actividad 2.1.
 lang: es
 timezone: Europe/Madrid
 
@@ -25,3 +25,6 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - ejercicio2B.md
+  - docs
+  - vendor
