@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Blog de Alejo</title>
+		<description>Blog personal de Alejo sobre música actual, con el tema Lagrange de Jekyll para la Actividad 2.1.</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Cómo descubro música nueva cada semana</title>
+				
+					<dc:creator>Alejo</dc:creator>
+				
+				
+					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/img/playlist.svg&quot; alt=&quot;Lista de reproducción con notas musicales&quot; /&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Mon, 21 Dec 2026 18:00:00 +0100</pubDate>
+				<link>https://Alejor07.github.io/DescubrirMusicaNueva</link>
+				<guid isPermaLink="true">https://Alejor07.github.io/DescubrirMusicaNueva</guid>
+			</item>
+		
+			<item>
+				<title>Bad Bunny, artista top en el Wrapped</title>
+				
+					<dc:creator>Alejo</dc:creator>
+				
+				
+					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/img/wrapped.svg&quot; alt=&quot;Trofeo y notas musicales del resumen anual de escucha&quot; /&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate>
+				<link>https://Alejor07.github.io/BadBunny-Wrapped</link>
+				<guid isPermaLink="true">https://Alejor07.github.io/BadBunny-Wrapped</guid>
+			</item>
+		
+			<item>
+				<title>Nuevo álbum de Anuel AA</title>
+				
+					<dc:creator>Alejo</dc:creator>
+				
+				
+					<description>&lt;p&gt;&lt;img src=&quot;/actividad21-2A/assets/img/album-urbano.svg&quot; alt=&quot;Portada ilustrada de un álbum de música urbana&quot; /&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+				<link>https://Alejor07.github.io/NuevoAlbumAnuelAA</link>
+				<guid isPermaLink="true">https://Alejor07.github.io/NuevoAlbumAnuelAA</guid>
+			</item>
+		
+	</channel>
+</rss>

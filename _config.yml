@@ -1,29 +1,30 @@
-# Site Build Settings
+title: Blog de Alejo
+author: Alejo
+email: alejo@gmail.com
+description: >- 
+  Blog personal de Alejo sobre música actual, con el tema Lagrange de Jekyll para la Actividad 2.1.
+lang: es
+timezone: Europe/Madrid
 
-# Jekyll-paginate-v2 configuration
-#  pagination:
-#   enabled: true
-#   per_page: 5
-#   permalink: '/page/:num/'
-#   title: ':title - page :num of :max'
-#   limit: 0
-#   sort_field: 'date'
-#   sort_reverse: true
 
-# jekyll-paginate configuration
-paginate:            5
+baseurl: "/actividad21-2A" 
+url: "https://Alejor07.github.io" 
 
-# Build settings
-markdown:            kramdown
-highlighter:         rouge
-permalink:           /:title
-plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
+twitter_username: Alejor07
+github_username:  Alejor07
 
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
-description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+permalink: /:title
+paginate: 5
 
-# RSS 2.0 can be used instead of Atom by uncommenting following two lines
-#feed:
-#  path: rss-feed.xml
+plugins:
+  - jekyll-feed
+  - jekyll-paginate
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - ejercicio2B.md
+  - docs
+  - vendor
