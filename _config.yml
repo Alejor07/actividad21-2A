@@ -28,3 +28,4 @@ exclude:
   - ejercicio2B.md
   - docs
   - vendor
+  - amplify.yml
